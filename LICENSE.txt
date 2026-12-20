@@ -1,0 +1,11 @@
+Copyright (c) 2026 Lionbanner. All rights reserved.
+
+You may download these mods and use them in your own copy of the game, free of charge.
+You may show them in videos, streams and screenshots.
+
+Without written permission you may not re-upload or sell them, or use their code, art, sounds or voices in other projects.
+
+Parts made by others keep their own licences, which come with the downloads:
+BepInEx (MIT) and the SHCDE Script Extender (LGPL-3.0). Nothing here limits the rights those licences give you.
+
+The mods come as they are, without any warranty. Stronghold Crusader and its art belong to their owner.
