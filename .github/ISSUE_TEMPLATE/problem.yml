@@ -1,0 +1,42 @@
+name: Something broke
+description: Tell me about a problem with one of the mods
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thank you for telling me. Everyone can read this page, so leave out anything private.
+  - type: input
+    id: mod
+    attributes:
+      label: Which mod, and which version?
+      placeholder: Interiors 2.0.2
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you were doing, what you saw, and what you expected. Pictures help.
+    validations:
+      required: true
+  - type: dropdown
+    id: play
+    attributes:
+      label: How were you playing?
+      options:
+        - Single player
+        - Multiplayer, everyone has the mod
+        - Multiplayer, not everyone has the mod
+        - The game does not start
+    validations:
+      required: true
+  - type: input
+    id: others
+    attributes:
+      label: Other mods you have installed
+      placeholder: None
+  - type: textarea
+    id: log
+    attributes:
+      label: The log
+      description: Drag the file `BepInEx\LogOutput.log` from your game folder in here. Copy it before you start the game again, because each start writes a new one. It can show your Windows user name.
