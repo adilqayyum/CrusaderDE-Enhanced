@@ -6,7 +6,7 @@ Free mods for **Stronghold Crusader: Definitive Edition**, made by one person. E
 
 | Mod | What it does | Download | Multiplayer |
 |---|---|---|---|
-| Day, Night, Seasons & Weather | Day and night, torches and lit windows, rain, storms, snow and four seasons | [2.1](../../releases/tag/v2.1) | Works when everyone has it, else looks only; untested |
+| Day, Night, Seasons & Weather | Day and night, torches and lit windows, rain, storms, snow and four seasons | [2.3](../../releases/tag/v2.3) | Works when everyone has it, else looks only; untested |
 | Interiors | Rest the mouse on a building to see the rooms inside, and stock them to help the castle | [2.4](../../releases/tag/interiors-2.4) | Works when everyone has it, else looks only; untested |
 | Commanders | Promote knights and Arabian swordsmen to commanders who lead the men near them | [1.3](../../releases/tag/commanders-1.3) | Works when everyone has it, else looks only; untested |
 | Council | Seat a steward, marshal, chaplain and master builder in your keep | [1.1](../../releases/tag/council-1.1) | Works when everyone has it, else looks only; untested |
